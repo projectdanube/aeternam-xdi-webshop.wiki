@@ -195,7 +195,7 @@ The webshop stores the ticket in Maria's personal cloud using the following XDI 
 Some explanations:
 
  * **+!:did:sov:1yvXbmgPoUm4dl66D7KhyD** is the Webshop, i.e. the sender of the request.
- * ** *!:uuid:972ae814-0120-4361-81dc-473f9e8f7536** is an identifier for the train ticket.
+ * ** *!:uuid:972ae814-0120-4361-81dc-473f9e8f7536 ** is an identifier for the train ticket.
  * The **ispush** entry is a reference to a link contract that pushes updates to all parties when the ticket is updated. See next section for that link contract.
  * The **contract** is a reference to the link contract for sending this request to store the ticket. It is a standard link contract that requires Maria to manually approve the request.
  * The **to** is the target of the request to store the ticket. This uses a variable, since Maria's identifier is not known at the time this request is created.
