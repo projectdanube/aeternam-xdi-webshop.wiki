@@ -55,6 +55,6 @@ Some explanations:
 
  * **+!:did:sov:1yvXbmgPoUm4dl66D7KhyD** is the Webshop, i.e. the sender of the request.
  * __*!:uuid:972ae814-0120-4361-81dc-473f9e8f7536__ is an identifier for the train ticket.
- * The **ispush** entry is a reference to a link contract that pushes updates to all parties when the ticket is updated. See next section for that link contract.
+ * The **ispush** entry is a reference to the [Ticket link contract](https://github.com/projectdanube/aeternam-xdi-webshop/wiki/Ticket-link-contract) that will push ticket updates to all subscribing parties.
  * The **contract** is a reference to the link contract for sending this request to store the ticket. It is a standard link contract that requires Maria to manually approve the request.
  * The **to** is the target of the request to store the ticket. This uses a variable, since Maria's identifier is not known at the time this request is created.
