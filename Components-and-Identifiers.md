@@ -10,7 +10,7 @@ The following components are involved and can be run on localhost to execute the
 
 ## Identifiers
 
-The following identifiers are used:
+The following Decentralized Identifiers (DIDs) are used:
 
  * `=maria / =!:did:sov:21tDAKCERh95uGgKbJNHYp`
  * `+webshop / +!:did:sov:1yvXbmgPoUm4dl66D7KhyD`
