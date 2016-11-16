@@ -13,18 +13,14 @@ The webshop stores the ticket in Maria's personal cloud using the following XDI 
 	        "t": "<$t>",
 	        "carrier": { "@id": "#carrier", "@type": "@id" },
 	        "passenger": { "@id": "#passenger", "@type": "@id" },
-	        "ispush": { "@id": "$is$push", "@type": "@id" },
-	        ":uuid:972ae814-0120-4361-81dc-473f9e8f7536": {
-	          "@id": "*!:uuid:972ae814-0120-4361-81dc-473f9e8f7536",
-	          "@type": "@id"
-	        }
+	        "ispush": { "@id": "$is$push", "@type": "@id" }
 	      }
 	    ],
 	    "@id": "+!:did:sov:1yvXbmgPoUm4dl66D7KhyD[$msg]@~0",
 	    "do": {
 	      "set-graph": {
 	        "@type": "@graph",
-	        ":uuid:972ae814-0120-4361-81dc-473f9e8f7536": {
+	        "*!:uuid:972ae814-0120-4361-81dc-473f9e8f7536": {
 	          "departure": {
 	            "city": "Vienna"
 	          },
