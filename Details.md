@@ -1,4 +1,4 @@
-This page contains more details about the ÆTERNAM "Passenger Name Record" (PNR) demo.
+This page contains some technical details about the ÆTERNAM "Passenger Name Record" (PNR) demo.
 
 ## Components
 
