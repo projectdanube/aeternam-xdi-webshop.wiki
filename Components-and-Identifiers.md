@@ -30,7 +30,7 @@ The following Decentralized Identifiers (DIDs) are used:
 
 ## Identifier discovery
 
-For the purpose of the demo, identifers are registered in a centralized cloud service at https://registry.xdi2.org/. This will be replaced by distributed ledger technology (DLT).
+For the purpose of this demo, identifiers are registered in a centralized cloud service at https://registry.xdi2.org/. This will be replaced by distributed ledger technology (DLT).
 
 See also "DID Specification Working Draft 05":
 
