@@ -8,6 +8,10 @@ The following components are involved and can be run on localhost to execute the
  * **Deutsche Bahn**, a railway operator: https://github.com/projectdanube/aeternam-xdi-db
  * **SNCF**, a railway operator: https://github.com/projectdanube/aeternam-xdi-sncf
 
+These components store their local XDI data in a file called **graph.xdi**. This can be deleted manually to reset the demo. Also, the components expose an XDI web-based status page at path **/xdi/**.
+
+The following components are not specific to the demo, but also required to run on localhost:
+
  * **XDI2 Connect Service** to discover personal clouds: http://github.com/projectdanube/xdi2-connect-service/
  * **XDI2 Auth Service** to process web-based requests to Maria'
 s personal cloud: http://github.com/projectdanube/xdi2-connect-auth-service/
