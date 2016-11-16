@@ -103,7 +103,7 @@ The train ticket is expressed in **JXD** format as follows:
 
 Some explanations:
 
- * ***!:uuid:972ae814-0120-4361-81dc-473f9e8f7536** is an identifier for the train ticket.
+ * __*!:uuid:972ae814-0120-4361-81dc-473f9e8f7536__ is an identifier for the train ticket.
 
 ## Request for personal data
 
