@@ -36,13 +36,14 @@ https://server.xdi2.org/XDIDiscoverer
 
 Maria's personal cloud is pre-configured to contain the following data:
 
-> =!:did:sov:21tDAKCERh95uGgKbJNHYp$card#address<#country>/&/"Deutschland"
-> =!:did:sov:21tDAKCERh95uGgKbJNHYp$card#address<#locality>/&/"Frankfurt"
-> =!:did:sov:21tDAKCERh95uGgKbJNHYp$card#address<#street>/&/"Hauptstrasse 18"
-> =!:did:sov:21tDAKCERh95uGgKbJNHYp$card<#first><#name>/&/"Maria"
-> =!:did:sov:21tDAKCERh95uGgKbJNHYp$card<#last><#name>/&/"Fischer"
+	=!:did:sov:21tDAKCERh95uGgKbJNHYp$card#address<#country>/&/"Deutschland"
+	=!:did:sov:21tDAKCERh95uGgKbJNHYp$card#address<#locality>/&/"Frankfurt"
+	=!:did:sov:21tDAKCERh95uGgKbJNHYp$card#address<#street>/&/"Hauptstrasse 18"
+	=!:did:sov:21tDAKCERh95uGgKbJNHYp$card<#first><#name>/&/"Maria"
+	=!:did:sov:21tDAKCERh95uGgKbJNHYp$card<#last><#name>/&/"Fischer"
 
 The above data is express in the **XDI DISPLAY** format. The "XDI Converter" can be used to convert to the JSON-based **JXD** format:
+
 https://server.xdi2.org/XDIConverter
 
 ## Ticket
