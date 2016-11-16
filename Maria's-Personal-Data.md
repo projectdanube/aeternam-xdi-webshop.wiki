@@ -31,3 +31,4 @@ https://server.xdi2.org/XDIConverter
 	  }
 	]
 
+In the demo, this personal data is pre-configured for Maria in **./src/main/webapp/WEB-INF/applicationContext.xml**.
